@@ -24,10 +24,16 @@ If you want to discuss technology or collaborate on a project, feel free to cont
 
 ---
 ### 💼 Work Experience
+**Software Support**
+<br>
+_Agosto 2025 – Septiembre 2025_
+* Managed the end-to-end resolution of incidents across multiple projects, implementing tailored technical fixes to strictly align with client requirements.
+* Evaluated and implemented scalable programming solutions to optimize development workflows and ensure consistent on-time delivery.
+* Leveraged AI-powered tools to accelerate data analysis and debugging processes within large-scale project architectures. 
 
 **Freelance Web Developer**
 <br>
-_March 2025 - Present_
+_March 2025 - Julio 2025_
 * **Project:** Sales Management System for Campomar Restaurant.
 * Designed and developed a custom web system for managing sales and orders.
 * Implemented business logic in the backend and managed the SQL database for transaction processing.
@@ -63,10 +69,16 @@ _March 2023 - September 2023_
 ![React Badge](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vue.js Badge](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
 ![Astro Badge](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
+![Next Bagde](https://img.shields.io/badge/Next.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Electron Badge](https://img.shields.io/badge/Electron-E6E6E6?style=for-the-badge&logo=electron&logoColor=47848F)
+![Laravel Badge](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=FAFAFA)
 
 #### Databases
 ![MySQL Badge](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL Server Badge](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+![PostgreSQL Badge](https://img.shields.io/badge/PostgreSQL-28678f?style=for-the-badge&logo=postgresql&logoColor=white)
+![Supabase Badge](https://img.shields.io/badge/Supabase-171717?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
+![Prisma Badge](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 
 #### Version Control & Tools
 ![Git Badge](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -92,7 +104,7 @@ _March 2023 - September 2023_
 
 ---
 
-### 📈 My GitHub Statistics
+### <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXhsemQ0aWw3aGg5cWE5aXVoN3gwb3BqdzQ2dHlreWxlcndzb3Y4biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/CtYFOdVbvTfgZunPEA/giphy.gif" width ="20"> My GitHub Statistics
 
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Santi1475&show_icons=true&hide_border=true&theme=dracula&include_all_commits=true" />
