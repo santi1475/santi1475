@@ -15,14 +15,17 @@ I am a passionate engineering student who's always willing to learn and work acr
 <br>
 If you want to discuss technology or collaborate on a project, feel free to contact me.
 </p>
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/santiago-guzmán-vásquez-4b2b45260" target="blank"><img align="center" src="https://github.com/kmhmubin/kmhmubin/blob/master/assets/linkedin.svg" alt="santiago-linkedin" height="30" width="30" /></a>
-<a href="mailto:santiguz1475@gmail.com" target="blank"><img align="center" src="https://www.iconpacks.net/icons/1/free-mail-icon-142-thumb.png" alt="santiago-email" height="30" width="30" /></a>
+<p align="center">
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Systems+Engineer;Continuous+Learner;Development+Lead;Tech+Researcher+%26+Enthusiast"></a>
 </p>
 
----
+<h3 align="left">Connect with me:</h3>
+
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santiguz1475@gmail.com)
+[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://linkedin.com/in/santiago-guzmán-vásquez-4b2b45260/)
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+
 ### 💼 Work Experience
 **Software Support**
 <br>
@@ -103,32 +106,21 @@ _March 2023 - September 2023_
 * **Transactional Systems:** Collaborated on the development of software for emerging businesses.
 
 ---
-
-### <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXhsemQ0aWw3aGg5cWE5aXVoN3gwb3BqdzQ2dHlreWxlcndzb3Y4biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/CtYFOdVbvTfgZunPEA/giphy.gif" width ="20"> My GitHub Statistics
-
+### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> Github Stats </b>
+<br>
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Santi1475&show_icons=true&hide_border=true&theme=dracula&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Santi1475&show_icons=true&hide_border=true&layout=compact&langs_count=8&theme=dracula"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Santi1475&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Santi1475&show_icons=true&hide_border=true&layout=compact&langs_count=8&theme=tokyonight"/>
 </p>
 
-![Santiago's Graph](https://github-readme-activity-graph.vercel.app/graph?username=Santi1475&custom_title=Gráfico%20de%20Actividad%20de%20Santiago%20en%20GitHub&bg_color=0D1117&color=7F3FBF&line=7F3FBF&point=7F3FBF&area_color=FFFFFF&title_color=FFFFFF&area=true)
+[![Santiago's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Santi1475&theme=github-light)](https://github.com/ashutosh00710/github-readme-activity-graph)
 <br><br>
-<p align="center">
-&nbsp;<img src="https://media.giphy.com/media/QaMcXSekUWx7aogAUr/giphy.gif" width="30" />&nbsp;Trofeos del Perfil de Git
-</p>
-<br>
 
 <p align="center">
-&nbsp;<a href="https://github.com/ryo-ma/github-profile-trophy">
-&nbsp; <img src="https://github-profile-trophy.vercel.app/?username=Santi1475&layout=compact&theme=algolia" alt="Santi1475" />
-&nbsp;</a>
-</p>
-
-<p align="center">
-&nbsp; <img&nbsp; src="https://raw.githubusercontent.com/Santi1475/Santi1475/main/resources/img/github-contribution-grid-snake.svg"
-&nbsp; &nbsp; alt="Santi1475" />
+  <img  src="https://raw.githubusercontent.com/Elanza-48/Elanza-48/main/resources/img/github-contribution-grid-snake.svg"
+    alt="example" />
 </p>
 
 <br>
 
----
+<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
