@@ -1,126 +1,225 @@
+<div align="center">
 
-# Hi everyone, I'm Santiago Guzmán (@Santi1475)
-<img align="center" alt="GIF" src="https://github.com/santi1475/santi1475/blob/4d791ced029746b0cb30132cdfba5fca736ea0f5/Portada1.png" width="100%" />
-<p width="45%">
-Hi, nice to meet you. Let me introduce myself in a few lines.
-  <ul>
-    <li>👨‍💻 I'm a <b>Systems Engineering Student</b></li>
-    <li>📍 Based in <b>El Porvenir, La Libertad, Perú</b></li>
-    <li>🏢 I'm working as a <b>Freelance Web Developer</b></li>
-    <li>🌱 I'm currently learning <b>Full Stack Development</b> and new technologies.</li>
-    <li>💬 You can ask me about <b>React, Vue, SQL, Python...</b></li>
-    <li>📮 You can contact me directly here: <b>santiguz1475@gmail.com</b>
-  </ul>
-I am a passionate engineering student who's always willing to learn and work across different technologies. I love to explore new challenges and try to solve real-life problems.
-<br>
-If you want to discuss technology or collaborate on a project, feel free to contact me.
-</p>
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Time+New+Roman&color=cyan&size=25&center=true&vCenter=true&width=600&height=100&lines=Systems+Engineer;Continuous+Learner;Development+Lead;Tech+Researcher+%26+Enthusiast"></a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:182633,50:1e3244,100:243d55&height=230&section=header&text=Santiago%20Guzmán%20Vásquez&fontSize=48&fontColor=f5ede0&fontAlignY=38&desc=Systems%20Engineer%20·%20Founder%20@%20GV%20Enterprise%20·%20Tech%20Lead%20@%20Kairos%20Systems&descSize=15&descAlignY=58&descColor=b96d49&animation=twinkling" width="100%"/>
 
-<h3 align="left">Connect with me:</h3>
+</div>
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:santiguz1475@gmail.com)
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" />](https://linkedin.com/in/santiago-guzmán-vásquez-4b2b45260/)
+<div align="center">
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=B96D49&center=true&vCenter=true&width=680&lines=Architecting+enterprise+systems+that+scale.;Founder+of+GV+Enterprise+%26+Kairos+Systems.;Full+Stack+%7C+Docker+%7C+AI-augmented+development.;Deployed+in+production.+Built+to+last.)](https://git.io/typing-svg)
 
-### 💼 Work Experience
-**Software Support**
-<br>
-_Agosto 2025 – Septiembre 2025_
-* Managed the end-to-end resolution of incidents across multiple projects, implementing tailored technical fixes to strictly align with client requirements.
-* Evaluated and implemented scalable programming solutions to optimize development workflows and ensure consistent on-time delivery.
-* Leveraged AI-powered tools to accelerate data analysis and debugging processes within large-scale project architectures. 
+<br/>
 
-**Freelance Web Developer**
-<br>
-_March 2025 - Julio 2025_
-* **Project:** Sales Management System for Campomar Restaurant.
-* Designed and developed a custom web system for managing sales and orders.
-* Implemented business logic in the backend and managed the SQL database for transaction processing.
-* Created an intuitive user interface with React to facilitate daily staff operations.
+[![Gmail](https://img.shields.io/badge/Email-182633?style=flat-square&logo=gmail&logoColor=b96d49)](mailto:santiguz1475@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-182633?style=flat-square&logo=linkedin&logoColor=b96d49)](https://linkedin.com/in/santiago-guzmán-vásquez-4b2b45260/)
+[![GitHub](https://img.shields.io/badge/GitHub-182633?style=flat-square&logo=github&logoColor=b96d49)](https://github.com/Santi1475)
+[![Location](https://img.shields.io/badge/La%20Libertad%2C%20Perú-182633?style=flat-square&logo=googlemaps&logoColor=b96d49)](https://maps.google.com)
 
-**Technical Support | Dignita. Tech**
-<br>
-_December 2024 - March 2025_
-* Part of the technical support team for the WorldCoin Project, managing and resolving user incidents.
-* Diagnosed issues and collaborated with the development team to ensure platform operation.
-
-**Web Developer | Dignita. Tech**
-<br>
-_March 2023 - September 2023_
-* Participated in the development of web applications using React, JavaScript/TypeScript, HTML5, and CSS3.
-* Collaborated on implementing new features and optimizing components.
+</div>
 
 ---
 
-### <img src="https://media2.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif?cid=ecf05e47a0n3gi1bfqntqmob8g9aid1oyj2wr3ds3mg700bl&rid=giphy.gif" width ="25"> Skills
+<br/>
 
-#### Languages
-![Python Badge](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C# Badge](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Java Badge](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![JavaScript Badge](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript Badge](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL Badge](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgZmlsbD0id2hpdGUiIHZpZXdCb3g9IjAgMCAyNTYgMjU2Ij48cGF0aCBkPSJNMjI0IDIwMFY1NmE4IDggMCAwIDAtOC04SDEzNnY1Nmg0OGE4IDggMCAwIDEgMCAxNkgxMzZ2NDBoNTZhOCA4IDAgMCAxIDAgMTZIMTM2djU2aDgwYTggOCAwIDAgMCA4LThabS05NiAwVjQ4SDQwYTggOCAwIDAgMC04IDh2NjRhOCA4IDAgMCAwIDE2IDB2LTIwaDUydjQySDU2YTggOCAwIDAgMCAwIDE2aDQ4djQySDQ4YTggOCAwIDAgMCAwIDE2aDUydjI0YTggOCAwIDAgMCAxNiAwdjY0aDY0YTggOCAwIDAgMCA4LTh2LTU2YTggOCAwIDAgMC0xNiAwdjIwSDgwdi00MmE4IDggMCAwIDAgMC0xNmg0MHYtNDJhOCA4IDAgMCAwIDAtMTZIMzA0di0yMGE4IDggMCAwIDAgMTYgMFY0OGE4IDggMCAwIDAgOC04aC02NFoiPjwvcGF0aD48L3N2Zz4=&logoColor=white)
-![HTML5 Badge](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3 Badge](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+## 〔 01 〕 About
 
-#### Frameworks & Libraries
-![React Badge](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vue.js Badge](https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vue.js&logoColor=4FC08D)
-![Astro Badge](https://img.shields.io/badge/Astro-FF5D01?style=for-the-badge&logo=astro&logoColor=white)
-![Next Bagde](https://img.shields.io/badge/Next.JS-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Electron Badge](https://img.shields.io/badge/Electron-E6E6E6?style=for-the-badge&logo=electron&logoColor=47848F)
-![Laravel Badge](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=FAFAFA)
+<img align="right" src="https://github-readme-stats.vercel.app/api?username=Santi1475&show_icons=true&hide_border=true&theme=dark&bg_color=182633&title_color=b96d49&icon_color=a2462b&text_color=f0e8df&ring_color=b96d49" width="420"/>
 
-#### Databases
-![MySQL Badge](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server Badge](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![PostgreSQL Badge](https://img.shields.io/badge/PostgreSQL-28678f?style=for-the-badge&logo=postgresql&logoColor=white)
-![Supabase Badge](https://img.shields.io/badge/Supabase-171717?style=for-the-badge&logo=supabase&logoColor=3FCF8E)
-![Prisma Badge](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+I'm a **Systems Engineer** and the founder behind **GV Enterprise**, a multi-sector venture building its technology division under the name **Kairos Systems**.
 
-#### Version Control & Tools
-![Git Badge](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Badge](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Visual Studio Code Badge](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+Since October 2025 I've been designing and deploying enterprise-grade software — systems that handle real operational load, serve real clients, and are built to evolve. I work across the full stack, containerize with Docker, ship to VPS, and integrate AI tools like **Claude Code** and **Gemini** into my development workflow to push quality and speed simultaneously.
+
+What drives me isn't just writing code — it's engineering solutions that outlast the sprint. Complex architecture, ambiguous problems, and high-stakes delivery are where I operate best.
+
+<br clear="right"/>
 
 ---
 
-### 🌱 Professional Skills
+<br/>
 
-* Leadership and Project Management
-* Effective and Assertive Communication
-* Teamwork and Collaboration
-* Problem Solving
-* Adaptability and Fast Learning
+## 〔 02 〕 Ventures
+
+<div align="center">
+
+![GV Enterprise](https://img.shields.io/badge/GV%20ENTERPRISE-182633?style=for-the-badge&logoColor=b96d49)
+&nbsp;&nbsp;**→**&nbsp;&nbsp;
+![Kairos Systems](https://img.shields.io/badge/KAIROS%20SYSTEMS-a2462b?style=for-the-badge&logoColor=f5ede0)
+
+</div>
+
+<br/>
+
+**GV Enterprise** is the holding company — a multi-sector platform currently building out its verticals. Its technology branch operates under the commercial identity of **Kairos Systems**, the engineering studio where software products are designed, built, and shipped.
+
+<br/>
+
+<div align="center">
+
+| | GV Enterprise | Kairos Systems |
+|---|---|---|
+| **Role** | Corporate holding / matriz | Technology & software division |
+| **Focus** | Multi-sector strategy & growth | Engineering, SaaS, cloud |
+| **Status** | Active — Oct 2025 | Active — Oct 2025 |
+
+</div>
+
+<br/>
+
+### What Kairos Systems delivers
+
+<div align="center">
+
+![Enterprise](https://img.shields.io/badge/Enterprise%20Systems-182633?style=for-the-badge&logo=databricks&logoColor=b96d49)
+![SaaS](https://img.shields.io/badge/SaaS%20Platforms-182633?style=for-the-badge&logo=amazonaws&logoColor=b96d49)
+![Landing Pages](https://img.shields.io/badge/Landing%20Pages-182633?style=for-the-badge&logo=vercel&logoColor=b96d49)
+![Cloud](https://img.shields.io/badge/Cloud%20%26%20VPS-182633?style=for-the-badge&logo=linux&logoColor=b96d49)
+
+</div>
 
 ---
 
-### 🏆 Achievements
+<br/>
 
-* **University Competitive Fund:** Participated in the development of an innovative technology proposal.
-* **Transactional Systems:** Collaborated on the development of software for emerging businesses.
+## 〔 03 〕 Experience
+
+<br/>
+
+<details open>
+<summary><b>🔧 Software Support Engineer &nbsp;·&nbsp; <sub>Aug – Sep 2025</sub></b></summary>
+<br/>
+
+> Managed end-to-end resolution of incidents across multiple concurrent production projects. Implemented scalable patterns to optimize delivery pipelines and accelerate debugging using AI-assisted tooling within large-scale architectures.
+
+</details>
+
+<br/>
+
+<details open>
+<summary><b>💻 Freelance Lead Developer &nbsp;·&nbsp; <sub>Mar – Jul 2025</sub></b></summary>
+<br/>
+
+> **Project:** Sales Management System — Campomar Restaurant
+>
+> Designed and shipped a full custom web system handling sales, order management, and operational reporting. Engineered the backend business logic, the relational database schema, and the React-based interface used daily by restaurant staff.
+
+</details>
+
+<br/>
+
+<details open>
+<summary><b>🛠️ Technical Support Specialist &nbsp;·&nbsp; Dignita. Tech &nbsp;·&nbsp; <sub>Dec 2024 – Mar 2025</sub></b></summary>
+<br/>
+
+> Part of the technical operations team for the WorldCoin Project. Owned user incident management from diagnosis to resolution, coordinating directly with the development team to sustain platform reliability.
+
+</details>
+
+<br/>
+
+<details open>
+<summary><b>🌐 Frontend Developer &nbsp;·&nbsp; Dignita. Tech &nbsp;·&nbsp; <sub>Mar – Sep 2023</sub></b></summary>
+<br/>
+
+> Built and optimized production web applications using React, TypeScript, HTML5, and CSS3. Delivered new features and component-level performance improvements across live environments.
+
+</details>
 
 ---
-### <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35"><b> Github Stats </b>
-<br>
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Santi1475&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Santi1475&show_icons=true&hide_border=true&layout=compact&langs_count=8&theme=tokyonight"/>
-</p>
 
-[![Santiago's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Santi1475&theme=github-light)](https://github.com/ashutosh00710/github-readme-activity-graph)
-<br><br>
+<br/>
 
-<p align="center">
-  <img  src="https://raw.githubusercontent.com/Elanza-48/Elanza-48/main/resources/img/github-contribution-grid-snake.svg"
-    alt="example" />
-</p>
+## 〔 04 〕 Stack
 
-<br>
+<br/>
 
-<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-182633?style=for-the-badge&logo=python&logoColor=b96d49)
+![TypeScript](https://img.shields.io/badge/TypeScript-182633?style=for-the-badge&logo=typescript&logoColor=b96d49)
+![JavaScript](https://img.shields.io/badge/JavaScript-182633?style=for-the-badge&logo=javascript&logoColor=b96d49)
+![C#](https://img.shields.io/badge/C%23-182633?style=for-the-badge&logo=c-sharp&logoColor=b96d49)
+![Java](https://img.shields.io/badge/Java-182633?style=for-the-badge&logo=openjdk&logoColor=b96d49)
+![SQL](https://img.shields.io/badge/SQL-182633?style=for-the-badge&logo=postgresql&logoColor=b96d49)
+![HTML5](https://img.shields.io/badge/HTML5-182633?style=for-the-badge&logo=html5&logoColor=b96d49)
+![CSS3](https://img.shields.io/badge/CSS3-182633?style=for-the-badge&logo=css3&logoColor=b96d49)
+
+<br/>
+
+**Frameworks & Libraries**
+
+![React](https://img.shields.io/badge/React-182633?style=for-the-badge&logo=react&logoColor=b96d49)
+![Next.js](https://img.shields.io/badge/Next.js-182633?style=for-the-badge&logo=nextdotjs&logoColor=b96d49)
+![Vue.js](https://img.shields.io/badge/Vue.js-182633?style=for-the-badge&logo=vue.js&logoColor=b96d49)
+![Astro](https://img.shields.io/badge/Astro-182633?style=for-the-badge&logo=astro&logoColor=b96d49)
+![Laravel](https://img.shields.io/badge/Laravel-182633?style=for-the-badge&logo=laravel&logoColor=b96d49)
+![Electron](https://img.shields.io/badge/Electron-182633?style=for-the-badge&logo=electron&logoColor=b96d49)
+
+<br/>
+
+**Data & Infrastructure**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-182633?style=for-the-badge&logo=postgresql&logoColor=b96d49)
+![MySQL](https://img.shields.io/badge/MySQL-182633?style=for-the-badge&logo=mysql&logoColor=b96d49)
+![SQL Server](https://img.shields.io/badge/SQL_Server-182633?style=for-the-badge&logo=microsoft-sql-server&logoColor=b96d49)
+![Supabase](https://img.shields.io/badge/Supabase-182633?style=for-the-badge&logo=supabase&logoColor=b96d49)
+![Prisma](https://img.shields.io/badge/Prisma-182633?style=for-the-badge&logo=prisma&logoColor=b96d49)
+![Docker](https://img.shields.io/badge/Docker-a2462b?style=for-the-badge&logo=docker&logoColor=f5ede0)
+![VPS](https://img.shields.io/badge/VPS-a2462b?style=for-the-badge&logo=linux&logoColor=f5ede0)
+
+<br/>
+
+**AI & Tooling**
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-a2462b?style=for-the-badge&logo=anthropic&logoColor=f5ede0)
+![Gemini](https://img.shields.io/badge/Gemini-a2462b?style=for-the-badge&logo=google&logoColor=f5ede0)
+![Git](https://img.shields.io/badge/Git-182633?style=for-the-badge&logo=git&logoColor=b96d49)
+![GitHub](https://img.shields.io/badge/GitHub-182633?style=for-the-badge&logo=github&logoColor=b96d49)
+![VS Code](https://img.shields.io/badge/VS_Code-182633?style=for-the-badge&logo=visual-studio-code&logoColor=b96d49)
+
+---
+
+<br/>
+
+## 〔 05 〕 Metrics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Santi1475&hide_border=true&layout=compact&langs_count=8&bg_color=182633&title_color=b96d49&text_color=f0e8df" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Santi1475&bg_color=182633&color=b96d49&line=a2462b&point=f5ede0&hide_border=true&area=true&area_color=a2462b)](https://github.com/ashutosh00710/github-readme-activity-graph)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Santi1475&theme=tokyonight&no-frame=true&column=6&margin-w=8&title=Stars,Commits,Repositories,Followers,PullRequest,Issues"/>
+
+</div>
+
+---
+
+<br/>
+
+<div align="center">
+
+[![Streak](https://streak-stats.demolab.com?user=Santi1475&theme=dark&hide_border=true&background=182633&ring=b96d49&fire=a2462b&currStreakLabel=b96d49&sideLabels=b96d49&dates=f0e8df&currStreakNum=f5ede0&sideNums=f5ede0)](https://git.io/streak-stats)
+
+</div>
+
+---
+
+<br/>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:243d55,50:1e3244,100:182633&height=140&section=footer&text=Kairos%20Systems%20·%20GV%20Enterprise&fontSize=18&fontColor=b96d49&fontAlignY=60&desc=La%20Libertad%2C%20Perú%20·%20santiguz1475%40gmail.com&descSize=12&descColor=f0e8df&descAlignY=80" width="100%"/>
+
+</div>
