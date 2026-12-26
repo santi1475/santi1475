@@ -1,0 +1,32 @@
+{
+  "type": "normal",
+  "backgroundColor": "#ffffff",
+  "foregroundColor": "#1f2328",
+  "strongColor": "#0B5D44",
+  "weakColor": "#8c959f",
+  "radarColor": "#0B5D44",
+  "contribColors": [
+    "#e6ebe8",
+    "#a9d3c0",
+    "#6FAE94",
+    "#2F8463",
+    "#0B5D44"
+  ],
+  "growingAnimation": false,
+  "fileName": "contributions-3d.svg",
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#0d1117",
+    "foregroundColor": "#f0f6fc",
+    "strongColor": "#4FB58A",
+    "weakColor": "#6e7681",
+    "radarColor": "#4FB58A",
+    "contribColors": [
+      "#21262d",
+      "#17503B",
+      "#237355",
+      "#37956F",
+      "#4FB58A"
+    ]
+  }
+}

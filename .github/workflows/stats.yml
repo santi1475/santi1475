@@ -1,0 +1,36 @@
+name: Update commit stats
+on:
+  schedule:
+    - cron: '17 6 * * *' # 01:17 in Lima
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/stats.yml', '.github/profile-3d.json']
+permissions:
+  contents: write
+concurrency: stats
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          options: user=santi1475&background=FFFFFF&border=D1D9E0&stroke=D1D9E0&ring=0B5D44&fire=0B5D44&currStreakNum=0B5D44&sideNums=0B5D44&currStreakLabel=0B5D44&sideLabels=1F2328&dates=59636E&card_width=846&timezone=America/Lima&disable_animations=true
+          path: profile/streak-light.svg
+      - uses: DenverCoder1/github-readme-streak-stats@125aaaf200620410446ebfa51897fca3607e04fd # v1.8.2
+        with:
+          options: user=santi1475&background=0D1117&border=3D444D&stroke=3D444D&ring=4FB58A&fire=4FB58A&currStreakNum=4FB58A&sideNums=4FB58A&currStreakLabel=4FB58A&sideLabels=F0F6FC&dates=9198A1&card_width=846&timezone=America/Lima&disable_animations=true
+          path: profile/streak-dark.svg
+      - uses: yoshi389111/github-profile-3d-contrib@7d95e7d4cdc028dd1e1cbd957d65f35efb12ae39 # v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: santi1475
+          SETTING_JSON: .github/profile-3d.json
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add profile profile-3d-contrib
+          git diff --cached --quiet && exit 0
+          git commit -m 'Update commit stats'
+          git push
